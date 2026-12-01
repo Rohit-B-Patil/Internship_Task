@@ -1,0 +1,6 @@
+101,Rohit,25,Python,85
+102,Amit,23,React,90
+103,Sneha,24,Python,78
+104,Priya,22,Java,95
+105,Rahul,26,Python,72
+106,Jarvis,1000,AI,100.0
