@@ -1,6 +1,3 @@
-# % 10 → Extract the last digit.
-# * 10 + digit → Build the reversed number.
-# // 10 → Remove the last digit.
 
 num = int(input("Enter a number: "))
 

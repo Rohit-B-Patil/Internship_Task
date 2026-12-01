@@ -1,5 +1,3 @@
-# Product of all numbers from 1 to the given number
-# 0!=1
 
 num = int(input("Enter a number: "))
 factorial = 1

@@ -1,4 +1,4 @@
-# Prime number=>a number greater than 1 that is divisible only by 1 and itself.
+
 num = int(input("Enter number: "))
 
 if num <= 1:
