@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="registration-page">
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <h2 class="logo">Student Portal</h2>
+
+        <div class="nav-links">
+            <a href="personal-profile.html">Profile</a>
+            <a href="student-registration.html">Registration</a>
+            <a href="student-records.html">Students</a>
+            <a href="semantic-elements.html">About</a>
+        </div>
+    </nav>
+
+    <main class="page-container">
+
+        <section class="form-card">
+
+            <h1>Student Registration</h1>
+
+            <p class="form-description">
+                Please fill in your details to register.
+            </p>
+
+            <form action="#" method="post">
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="dob">Date of Birth</label>
+                        <input
+                            type="date"
+                            id="dob"
+                            name="dob"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="age">Age</label>
+                        <input
+                            type="number"
+                            id="age"
+                            name="age"
+                            min="1"
+                            max="100"
+                        >
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label>Gender</label>
+
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="gender" value="Male">
+                            Male
+                        </label>
+
+                        <label>
+                            <input type="radio" name="gender" value="Female">
+                            Female
+                        </label>
+
+                        <label>
+                            <input type="radio" name="gender" value="Other">
+                            Other
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Technical Skills</label>
+
+                    <div class="options">
+                        <label>
+                            <input type="checkbox" name="skills" value="HTML">
+                            HTML
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="skills" value="CSS">
+                            CSS
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="skills" value="Python">
+                            Python
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="course">Select Course</label>
+
+                    <select id="course" name="course" required>
+                        <option value="">Choose a course</option>
+                        <option value="Python">Python</option>
+                        <option value="React">React</option>
+                        <option value="Java">Java</option>
+                        <option value="Full Stack">
+                            Full Stack Development
+                        </option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address</label>
+
+                    <textarea
+                        id="address"
+                        name="address"
+                        rows="4"
+                        placeholder="Enter your address"
+                    ></textarea>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="submit-button">
+                        Register
+                    </button>
+
+                    <button type="reset" class="reset-button">
+                        Clear Form
+                    </button>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Day 7 - CSS Fundamentals | Student Registration</p>
+    </footer>
+
+</body>
+</html>
