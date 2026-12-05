@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Student Management</h1>
+            <p>Add, search and manage student records</p>
+        </header>
+
+        <!-- Student Registration Form -->
+        <section class="card">
+            <h2>Add New Student</h2>
+
+            <form id="studentForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter student name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter email address"
+                    required
+                >
+
+                <select id="course" required>
+                    <option value="">Select Course</option>
+                    <option value="Python">Python</option>
+                    <option value="React">React</option>
+                    <option value="Java">Java</option>
+                </select>
+
+                <button type="submit">Add Student</button>
+
+            </form>
+        </section>
+
+        <!-- Search and Filter -->
+        <section class="card">
+            <h2>Student Records</h2>
+
+            <div class="search-section">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by name or email"
+                >
+
+                <select id="filterCourse">
+                    <option value="All">All Courses</option>
+                    <option value="Python">Python</option>
+                    <option value="React">React</option>
+                    <option value="Java">Java</option>
+                    <option value="API User">API User</option>
+                </select>
+
+            </div>
+
+            <p id="studentCount">Total Students: 0</p>
+
+            <div id="studentList"></div>
+
+        </section>
+
+        <!-- API Section -->
+        <section class="card">
+            <h2>External API Data</h2>
+
+            <button id="loadUsers">Load Users From API</button>
+
+            <p id="apiStatus"></p>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

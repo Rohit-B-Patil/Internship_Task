@@ -1,0 +1,6 @@
+const billInput=document.getElementById("bill-amount")
+const tipPercentageInput=document.getElementById("tip-percentage  ")
+const calculateBtn=document.getElementById("calculate-btn")
+const errorMessageElement=document.getElementById("error-message")
+const tipAmountElement=document.getElementById("tip-amount")
+const totalBillElement=document.getElementById("total-bill")

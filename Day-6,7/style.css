@@ -1,7 +1,4 @@
 
-/* =====================================
-   1. COMMON STYLES
-===================================== */
 
 * {
     margin: 0;
@@ -37,9 +34,7 @@ h1, h2, h3 {
     margin-bottom: 25px;
 }
 
-/* =====================================
-   2. NAVIGATION BAR
-===================================== */
+/* NAVIGATION BAR */
 
 .navbar {
     background-color: #1e293b;
@@ -76,9 +71,7 @@ h1, h2, h3 {
     color: #38bdf8;
 }
 
-/* =====================================
-   3. PERSONAL PROFILE PAGE
-===================================== */
+/* PERSONAL PROFILE PAGE */
 
 .profile-card {
     display: flex;
@@ -135,7 +128,7 @@ h1, h2, h3 {
     padding-left: 25px;
 }
 
-/* Flexbox skills cards */
+/* Flexbox */
 
 .skills-container {
     display: flex;
@@ -159,9 +152,7 @@ h1, h2, h3 {
     background-color: #bfdbfe;
 }
 
-/* =====================================
-   4. STUDENT REGISTRATION FORM
-===================================== */
+/* STUDENT REGISTRATION FORM */
 
 .form-card {
     max-width: 700px;
@@ -273,9 +264,7 @@ h1, h2, h3 {
     background-color: #cbd5e1;
 }
 
-/* =====================================
-   5. STUDENT RECORDS TABLE
-===================================== */
+/* STUDENT RECORDS TABLE */
 
 .table-card h1 {
     margin-bottom: 8px;
@@ -336,9 +325,7 @@ h1, h2, h3 {
     border-radius: 15px;
 }
 
-/* =====================================
-   6. SEMANTIC HTML PAGE
-===================================== */
+/* SEMANTIC HTML PAGE */
 
 .site-header {
     background-color: #1e40af;
@@ -409,9 +396,7 @@ h1, h2, h3 {
     margin-bottom: 8px;
 }
 
-/* =====================================
-   7. COMMON FOOTER
-===================================== */
+/* COMMON FOOTER */
 
 .footer {
     background-color: #1e293b;
@@ -425,9 +410,7 @@ h1, h2, h3 {
     margin: 5px;
 }
 
-/* =====================================
-   8. RESPONSIVE DESIGN
-===================================== */
+/* RESPONSIVE DESIGN */
 
 /* Tablet screens */
 
