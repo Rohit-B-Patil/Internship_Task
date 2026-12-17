@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/students/7/
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Meera Chavan\",\r
+
+    \    \"email\": \"meera.chavan@example.com\",\r
+
+    \    \"course\": \"AWS and DevOps\",\r
+
+    \    \"age\": 23\r
+
+    }"
+order: 3000
